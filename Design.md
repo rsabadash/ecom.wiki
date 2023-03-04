@@ -1,0 +1,1 @@
+Design of the administrative part implemented based on [CryptoHunt](https://www.figma.com/file/feI5GvxelyIRcQW4nugc9a/CryptoHunt-v1.1-(Light-%26-Dark-Mode)?node-id=872%3A0&t=6SnbRC2l6MZLyb7F-0).
